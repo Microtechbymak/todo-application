@@ -431,3 +431,115 @@ body {
   flex-direction: column;
   gap: 0.2rem;
 }
+
+/* ========================================
+   Responsive Design (Tablet & Mobile)
+   ======================================== */
+
+/* Tablet View */
+@media (max-width: 768px) {
+  .app-container {
+    padding: 1.5rem 1rem 1.75rem;
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem;
+    gap: 1.15rem;
+  }
+
+  .task-summary {
+    flex-wrap: wrap;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-group--title,
+  .form-group--submit {
+    grid-column: 1 / -1;
+  }
+
+  .form-group--submit .btn-primary {
+    width: 100%;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 1rem 0.85rem 1.5rem;
+  }
+
+  .app-header {
+    padding: 1.25rem;
+    border-radius: var(--radius-md);
+  }
+
+  .app-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .header-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .summary-pill {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .card {
+    padding: 1.15rem;
+    border-radius: var(--radius-md);
+  }
+
+  /* Stack all form fields vertically on small screens */
+  .task-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+  }
+
+  .btn-primary {
+    width: 100%;
+  }
+
+  .tasks-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .filter-group {
+    display: flex;
+    width: 100%;
+  }
+
+  .btn-filter {
+    flex: 1;
+    text-align: center;
+    padding: 0.45rem 0.5rem;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+    padding: 0.95rem 1rem;
+  }
+
+  .task-actions {
+    width: 100%;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .btn-action {
+    flex: 1;
+    padding: 0.45rem 0.75rem;
+  }
+}
